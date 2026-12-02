@@ -13,7 +13,7 @@
 
 ## 📖 Overview
 
-This project pulls live data from the **National Park Service (NPS) Developer API**, cleans and normalizes it, and answers two practical questions for park-goers and analysts alike:
+This project pulls live data from the **National Park Service (NPS) Developer API**, cleans and normalizes it, and answers two practical questions for park visitors and analysts alike:
 
 1. **Where can I hike with my dog?** — Which National Parks offer the most listed pet-friendly hiking activities, and what are the details (duration, season, trail names)?
 2. **Which parks draw the most visitors, and how has that changed?** — Ranking the 54 official U.S. National Parks by cumulative recreation visits from 2006–2025, including the impact of the 2020 disruption.
